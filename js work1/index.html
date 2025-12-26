@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <form onsubmit="return validate()">
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name">
+            <span id="err1"></span>
+        </div>
+        <div>
+            <label for="number">Phone Number:</label>
+            <input type="text" id="number">
+            <span id="err2"></span>
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password">
+            <span id="err3"></span>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

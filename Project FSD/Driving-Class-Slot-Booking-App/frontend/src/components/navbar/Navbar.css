@@ -1,0 +1,88 @@
+:root {
+    --primary-color: #ff6a3d; /* Customize your theme color */
+    --transition-duration: 300ms;
+  }
+  
+  body.dark {
+    background-color: #121212;
+    color: #ffffff;
+  }
+  
+  body.light {
+    background-color: #ffffff;
+    color: #121212;
+  }
+  
+  /* Navbar Styles */
+  .navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .navbar-title {
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: serif;
+  }
+  
+  .navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+  
+  .navbar-links li {
+    list-style: none;
+  }
+  
+  .navbar-links a {
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color: inherit;
+    transition: color var(--transition-duration), border-color var(--transition-duration);
+  }
+  
+  .navbar-links a:hover {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+  }
+  
+  .navbar-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform var(--transition-duration);
+  }
+  
+  .navbar-icon:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Responsive Styles */
+  @media screen and (max-width: 768px) {
+    .navbar-links {
+      display: none;
+    }
+  
+    .responsive-menu {
+      display: block;
+      position: absolute;
+      top: 60px;
+      width: 100%;
+      background-color: inherit;
+    }
+  
+    .responsive-menu ul {
+      list-style-type: none;
+      padding: 1rem;
+    }
+  
+    .responsive-menu li {
+      margin: 1rem 0;
+      text-align: center;
+    }
+  }
+  

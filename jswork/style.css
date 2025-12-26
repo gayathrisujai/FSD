@@ -1,0 +1,26 @@
+.container{
+    padding-top: 1px;
+    padding-bottom: 15px;
+    background-color: blanchedalmond;
+    max-width: 25%;
+    margin-top: 10%;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    font-family: cursive;
+}
+body{
+    background-image: url(img/OIP\ \(9\).jpeg);
+    background-size: cover;
+}
+.mb-4{
+    padding-left: 4%;
+    padding-right: 5%;
+}
+.head{
+    text-align: center;
+    font-family: cursive;
+}
+.button{
+    padding-left: 35%;
+}

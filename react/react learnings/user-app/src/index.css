@@ -1,0 +1,13 @@
+
+
+body{
+  background-color: rgba(9, 8, 6, 0.863);
+}
+
+a{
+  color: white;
+}
+
+a:hover{
+  color: rgb(4, 3, 1);
+}

@@ -1,0 +1,17 @@
+
+
+body{
+  /* background-color: antiquewhite;
+   */
+   background-image: url('/public/moviepic.jpg');
+  margin: 0%;
+  padding: 0px;
+}
+
+a{
+  color: rgb(253, 253, 253);
+}
+
+a:hover{
+  color: rgb(0, 0, 0);
+}

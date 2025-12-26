@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "colors": "^1.4.0",
+    "nodemon": "^3.1.4"
+  },
+  "name": "node-basics",
+  "version": "1.0.0",
+  "description": "This is my first node project",
+  "main": "app.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Gayathri S",
+  "license": "ISC"
+}
